@@ -1,6 +1,6 @@
-# Transacoes, Backup e Recovery no MySQL
+# Criando Transações, Executando Backup e Recovery de Banco de Dados
 
-Projeto pratico do desafio da DIO sobre controle transacional, procedures, eventos agendados e backup/recovery logico no MySQL 8.0.
+Projeto pratico do desafio da DIO para a **Formação SQL Database Specialist** sobre controle transacional, procedures, eventos agendados e backup/recovery logico no MySQL 8.0.
 
 ## Estrutura do Projeto
 
@@ -17,3 +17,15 @@ mysqldump -u root -p --routines --events --triggers --databases ecommerce > back
 Simulacao de perda e restauracao:
 mysql -u root -p -e "DROP DATABASE IF EXISTS ecommerce;"
 mysql -u root -p < backup_ecommerce_completo.sql
+
+---
+
+## 🤝 Conecte-se Comigo
+
+<p align="center">
+  <img src="https://github.com/HigorCamposGit.png" width="100px" style="border-radius: 50%;" alt="Foto de Higor de Campos" /><br />
+  <b>Projeto atualizado por:</b> <a href="https://github.com/HigorCamposGit">Higor de Campos</a>
+</p>
+
+---
+
